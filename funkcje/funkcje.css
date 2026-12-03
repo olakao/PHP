@@ -1,0 +1,45 @@
+body {
+    padding: 30px;
+    background-color: hsl(140, 53%, 96%);
+    font-family: "Courier New", monospace;
+}
+
+h1 {
+    margin-top: 0;
+    color: #205030;
+    text-shadow: 1px 1px 1px gray;
+}
+
+li {
+    font-style: italic;
+    color: #333;
+    text-shadow: 1px 1px 1px gray;
+}
+
+span {
+    color: #50C878;
+    font-weight: bold;
+}
+
+td, th {
+    border: solid 1px;
+    padding: 2px;
+    min-width: 50px;
+    text-align: center;
+}
+
+td:first-child, th:first-child {
+    min-width: 100px;
+}
+
+th {
+    font-style: italic;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+.max {
+    background-color: #50C878;
+}
